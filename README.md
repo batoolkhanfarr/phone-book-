@@ -11,7 +11,7 @@ Built with **HTML, CSS, and JavaScript**. This project is for learning and pract
 ## Technologies Used
 - **HTML5** – for structure  
 - **CSS3** – for styling  
-- **JavaScript ** – for interactivity
+- **JavaScript** – for interactivity
 
 ## How to Run
 1. Open `index.html` in your browser.  
