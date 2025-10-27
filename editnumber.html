@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit number</title>
+</head>
+<style>
+body{
+    background-image: url('img3.jpeg');
+            background-size: cover;
+            background-repeat: no-repeat; 
+}
+
+.out {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; 
+  width: 100%; 
+}
+
+.in {
+    background-color: rgba(255, 255, 255, 0.5); 
+    width: 60%;
+    height:80% ;
+}
+input
+{
+    border-radius: 20px;
+  padding: 10px 20px;
+  
+  
+  width: 300px;
+  height: 40px;
+
+  border: 1px solid #ccc;
+  font-size: 16px;
+  font-family: Arial, sans-serif;  
+}
+.button1 {
+            border: none;
+            border-radius: 10px; 
+            background-color:white; 
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+select {
+  border-radius: 20px;
+  padding: 10px 20px;
+  width: 300px;
+  height: 40px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+</style>
+<body>
+
+    <div class="out">
+        <div class="in">
+            <center>
+                <h2 style=" color:white;"> تعديل رقم</h2>
+                <form>
+                    <select id="category" name="category">
+                        <option value=""> حدد النوع</option>
+                        <option value="government">دوائر حكومية</option>
+                        <option value="hospitals">مستشفيات</option>
+                        <option value="universities">جامعات</option>
+                        <option value="emergencies">طوارئ</option>
+                    </select><br><br>
+                    <input type="text" id="name" name="name" placeholder="ادخل الرقم المراد تعديله "><br><br>
+                    <input type="text" id="name" name="name" placeholder="  ادخل الاسم"><br>
+                    <input type="tel" id="number" name="number" placeholder="  ادخل الرقم"><br>
+                    <input type="email" id="email" name="email" placeholder=" ادخل البريد الاكتروني"><br><br>
+                    <button  class="button1" > تعديل الرقم</button>
+<button class="button1"> <a href='index.html'">العودة إلى الصفحة الرئيسي</a></button>
+
+                </form>
+            </center>
+        </div>
+    </div>
+    
+</body>
+</html>

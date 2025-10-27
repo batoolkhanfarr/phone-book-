@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone book</title>
+    <style type="text/css">
+       .header {
+            height: 200px;
+            width: 100%;
+            background-image: url('img.jpeg');
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .header2 {
+            height: 35px;
+            width: 100%;
+            background-color:rgb(100, 101, 102);
+           
+        }
+        
+       .outdiv{
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+        }
+        
+       .leftdiv {
+            width: 87%;
+            background-color:white;
+            padding: 20px;
+        }
+        
+       .rightdiv {
+            width: 13%;
+            background-image: url('img2.jpeg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+       .button1 {
+            border: none;
+            border-radius: 10px; 
+            background-color: rgba(255, 255, 255, 0.5); 
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        
+       .button1:hover {
+            background-color:aliceblue; 
+        }
+        
+        #myTable {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #ddd;
+        }
+        
+        #myTable th, #myTable td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;}
+            #myTable th {
+            background-color:rgb(100, 101, 102);
+            color: #fff; 
+        }
+        ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: inline;
+  margin-right: 200px;
+  color:white ;
+}
+a{color: #fff;
+  text-decoration: none;}
+    </style>
+</head>
+<body>
+    <div class="header"></div>
+
+<div  class="header2">
+  <center>
+  <ul>
+    <li><a href="addnum.html"> ادخال رقم </a></li>
+    <li><a href="editnumber.html"> تعديل رقم</a></li>
+    <li><a href="delnumber.html">  حذف رقم</a></li>
+    <li><a href="problem.html">   الابلاغ عن مشكلة</a></li>
+    <li></li>
+
+  </ul>
+</center>
+</div>
+    <div class="outdiv">
+        <div class="leftdiv">
+            <table id="myTable">
+                <tr>
+                  <th> الاسم</th>
+                  <th>الرقم</th>
+                  <th> البريد الاكتروني</th>
+                </tr>
+                <tr>
+                  <td>---------</td>
+                  <td> -------------</td>
+                  <td>----------------</td>
+                </tr>
+              </table>
+        </div>
+        <div class="rightdiv">
+            <br><br>
+            <button class="button1" onclick="t1()">دوائر حكومية</button><br><br>
+            <button class="button1" onclick="t2()">جامعات</button><br><br>
+            <button class="button1" onclick="t3()">مستشفيات</button><br><br>
+            <button class="button1" onclick="t4()">الطوارئ</button><br><br>
+        </div>
+    </div>
+    <script>
+        const table = document.getElementById('myTable');
+        function t1() {
+          table.innerHTML = `
+            <tr>
+              <th> الاسم</th>
+              <th> الرقم</th>
+              <th>البريد الاكتروني</th>
+            </tr>
+            <tr>
+              <th>وزارة الحكم المحلي</th>
+              <th>02-240192</th>
+              <th> info@molg.pna.ps</th>
+            </tr>
+            <tr>
+                <th>وزارة الداخلية</th>
+                <th>009722429244</th>
+                <th> info@moi.pna.ps</th>
+               </tr>
+               <tr>
+                <th>وزارة المالية</th>
+                <th>2978812</th>
+                <th> info@pmof.ps</th>
+               </tr>
+               <tr>
+               <th>وزارة الخارجية</th>
+                <th>00970-2-2943140</th>
+                <th> info@mofa-gov.ps</th>
+               </tr>
+               <tr>
+                <th>وزارة الثقافة</th>
+                <th>00970(2)2413859</th>
+                <th> moc@moc.pna.ps</th>
+               </tr>
+               <tr>
+                <th>وزارة الزراعة</th>
+                <th>022403360</th>
+                <th> info@moa.pna.ps</th>
+               </tr>
+              
+
+          `;
+        }
+      
+        function t2() {
+          table.innerHTML = `
+          <tr>
+              <th> الاسم</th>
+              <th> الرقم</th>
+              <th>  البريد الاكتروني</th>
+            </tr>
+          <tr>
+                <th> الجامعة العربية الامريكية</th>
+                <th>04 241 888</th>
+                <th></th>
+               </tr>
+               <tr>
+                <th> جامعة النجاح الوطنية</th>
+                <th> 0593 920 000</th>
+                <th></th>
+               </tr>
+               <tr>
+                <th> جامعة بيرزيت</th>
+                <th>02 298 2000</th>
+                <th></th>
+               </tr>
+               <tr>
+                <th>جامعة القدس المفتوحة</th>
+                <th>09 294 5551</th>
+                <th></th>
+               </tr>
+               <tr>
+                <th>جامعة اريحا </th>
+                <th>02 2220840</th>
+                <th></th>
+               </tr>
+               <tr>
+                <th>جامعة القدس</th>
+                <th>02 275 6200</th>
+                <th></th>
+               </tr>
+          `;
+        }
+
+        function t3() {
+          table.innerHTML = `
+          <tr>
+                <th> الاسم</th>
+                <th> الرقم</th>
+                <th>  البريد الاكتروني</th>
+               </tr>
+               <tr>
+                <th> المستشفى الانجيلي</th>
+                <th> 9-238-3818</th>
+                 <th> </th>
+               </tr>
+               <tr>
+                <th> مستشفى النجاح الجامعي</th>
+                <th> 09 233 1471</th>
+                 <th> </th>
+               </tr>
+               <tr>
+                <th> مستشفى رفيديا الجراحي</th>
+                <th>--------</th>
+                 <th> </th>
+               </tr>
+               <tr>
+                <th> مستشفى ابن سينا</th>
+                <th> 0562 434 000</th>
+                 <th> </th>
+               </tr>
+               <tr>
+                <th> المستشفى العريي</th>
+                <th>09 235 3000</th>
+                 <th> </th>
+               </tr>
+          `;
+        }
+      
+        function t4() {
+          table.innerHTML = `
+          <tr>
+                <th> الاسم</th>
+                <th> الرقم</th>
+                 <th> البريد الاكتروني </th>
+               </tr>
+               
+               <tr>
+                <th> الشرطة</th>
+                <th>100</th>
+                 <th> </th>
+               </tr>
+               <tr>
+                <th> الاسعاف</th>
+                <th>101</th>
+                 <th> </th>
+               </tr>
+               <tr>
+                <th> الدفاع المدني</th>
+                <th>102</th>
+                 <th> </th>
+               </tr>
+              
+          `;
+        }
+    </script>
+</body>
+</html>
